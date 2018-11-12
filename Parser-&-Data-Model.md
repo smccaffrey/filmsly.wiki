@@ -11,7 +11,9 @@ theatre_chain
 │   │   theatre_url
 │   └─── theatre_showtimes
 │       │    current_datetime
-│       │    active_showtimes -> list
-│       │       └─── showtime_purchase_link
-│       │    inactive_showtimes -> list
+│       │    movie_name
+│       │       └─── active_showtimes -> list
+│       │                 └─── showtime_purchase_link
+│       │       └─── inactive_showtimes -> list
+│       │       
 ```
